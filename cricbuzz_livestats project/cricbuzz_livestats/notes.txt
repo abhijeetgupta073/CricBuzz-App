@@ -1,0 +1,5 @@
+pip install -r requirements.txt
+rapid key 870382fc58msha28616d85a7860dp1f2c50jsn2ad002881160
+
+cd cricbuzz_livestats
+streamlit run app.py
